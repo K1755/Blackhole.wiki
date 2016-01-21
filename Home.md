@@ -7,4 +7,4 @@ _Hi. : D_
 `Hi. : D`
 > Hi. : D
 
-[Linkki]
+[Linkki]()
