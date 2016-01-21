@@ -7,4 +7,4 @@ _Hi. : D_
 `Hi. : D`
 > Hi. : D
 
-[Linkki](https://github.com/K1755/Blackhole.wiki.git)
+[Linkki](Event_Horizon)
