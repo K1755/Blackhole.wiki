@@ -91,9 +91,9 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/K1755/Blackhole.wiki.git)
-  * [Linkki asiakasprofiiliin 2](https://github.com/K1755/Blackhole.wiki.git)
-  * [Linkki asiakasprofiiliin 3](https://github.com/K1755/Blackhole.wiki.git)
+  * [Linkki asiakasprofiiliin 1](Profiili 1)
+  * [Linkki asiakasprofiiliin 2](Profiili 2)
+  * [Linkki asiakasprofiiliin 3](Profiili 3)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
