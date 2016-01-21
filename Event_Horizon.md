@@ -1,1 +1,4 @@
-# Gravitional pull ## of blackhole ### affects light at **this point.**
+# Gravitional pull
+## of blackhole
+### affects light at
+**this point.**
